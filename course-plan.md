@@ -9,7 +9,7 @@ Este curso de 1 hora introduce a estudiantes de secundaria a la creación de sit
 **Prerrequisitos**: Ninguno  
 **Herramientas necesarias**: **¡Solo tu navegador web!** (Chrome, Firefox, Safari, Edge)
 
-📂 **Repositorio de Código Fuente**: [https://github.com/VetSmart-org/webdev-course-vetsmart](https://github.com/VetSmart-org/webdev-course-vetsmart)
+📂 **Repositorio de Código Fuente**: [https://github.com/1ASI0730-2610-17953-G3-VetCare/html-fundamentals-course-VetSmart](https://github.com/1ASI0730-2610-17953-G3-VetCare/html-fundamentals-course-VetSmart)
 
 ---
 
@@ -58,8 +58,8 @@ Este curso de 1 hora introduce a estudiantes de secundaria a la creación de sit
   - El CSS se escribe como `selector { propiedad: valor; }`.
   - Tipos de selectores: de etiqueta (`h1`), de clase (`.nombre`) y de id (`#nombre`).
   - Propiedades esenciales: `color`, `background-color`, `font-family`, `font-size`, `padding`, `margin`.
-- **Enlace**: [Ver la lección en YouTube](https://www.youtube.com/watch?v=PENDIENTE-LECCION-4) *(próximamente)*
-- **Práctica**: [Abrir ejercicio en JSFiddle](https://jsfiddle.net/PENDIENTE-L4) 👈 **¡Sin registro!**
+- **Enlace**: [Ver la lección en YouTube](https://youtu.be/0NQskebkKFY)
+- **Práctica**: [Abrir ejercicio en JSFiddle](https://jsfiddle.net/Chebas_16/4u6d3xs0/) 👈 **¡Sin registro!**
 
 ---
 
@@ -71,8 +71,8 @@ Este curso de 1 hora introduce a estudiantes de secundaria a la creación de sit
   - `margin: 0 auto` centra un bloque horizontalmente.
   - `border-radius` crea esquinas redondeadas.
   - Un enlace `<a>` con CSS puede verse como un botón.
-- **Enlace**: [Ver la lección en YouTube](https://www.youtube.com/watch?v=PENDIENTE-LECCION-5) *(próximamente)*
-- **Práctica**: [Abrir ejercicio en JSFiddle](https://jsfiddle.net/PENDIENTE-L5) 👈 **¡Solo abre y edita!**
+- **Enlace**: [Ver la lección en YouTube](https://youtu.be/QqpzlgObYfk)
+- **Práctica**: [Abrir ejercicio en JSFiddle](https://jsfiddle.net/Chebas_16/pysvbcon/) 👈 **¡Solo abre y edita!**
 
 ---
 
@@ -104,19 +104,19 @@ Este curso de 1 hora introduce a estudiantes de secundaria a la creación de sit
 
 ## Recursos Adicionales
 
-**Código fuente completo**: [Repositorio de GitHub](https://github.com/VetSmart-org/webdev-course-vetsmart)
+**Código fuente completo**: [Repositorio de GitHub](https://github.com/1ASI0730-2610-17953-G3-VetCare/html-fundamentals-course-VetSmart)
 
 **Todas las actividades prácticas**:
 
 | N° Lección | Actividad | Editor en línea | Código inicial |
 |---|---|---|---|
-| 1 | ¿Qué es HTML y CSS? | [JSFiddle](https://jsfiddle.net/9ogmhakf/6/) | [Ver código](https://github.com/VetSmart-org/webdev-course-vetsmart/blob/main/starter-files/Leccion1_QueEsUnSitioWeb_starter.html) |
-| 2 | Mi primera página HTML | [JSFiddle](https://jsfiddle.net/ufmskw68/) | [Ver código](https://github.com/VetSmart-org/webdev-course-vetsmart/blob/main/starter-files/Leccion2_EstructuraHTML_starter.html) |
-| 3 | Listas, imágenes y enlaces | [JSFiddle](https://jsfiddle.net/PENDIENTE-L3) | [Ver código](https://github.com/VetSmart-org/webdev-course-vetsmart/blob/main/starter-files/Leccion3_ElementosHTML_starter.html) |
-| 4 | Selectores y propiedades CSS | [JSFiddle](https://jsfiddle.net/PENDIENTE-L4) | [Ver código](https://github.com/VetSmart-org/webdev-course-vetsmart/blob/main/starter-files/Leccion4_IntroduccionCSS_starter.html) |
-| 5 | Centrar, colorear y decorar | [JSFiddle](https://jsfiddle.net/PENDIENTE-L5) | [Ver código](https://github.com/VetSmart-org/webdev-course-vetsmart/blob/main/starter-files/Leccion5_EstiloSimple_starter.html) |
-| 6 | Página de perfil personal | [JSFiddle](https://jsfiddle.net/PENDIENTE-L6) | [Ver código](https://github.com/VetSmart-org/webdev-course-vetsmart/blob/main/starter-files/Leccion6_PaginaPerfil_starter.html) |
-| 7 | Corrección de errores comunes | [JSFiddle](https://jsfiddle.net/PENDIENTE-L7) | [Ver código](https://github.com/VetSmart-org/webdev-course-vetsmart/blob/main/starter-files/Leccion7_ConsejosSiguientesPasos_starter.html) |
+| 1 | ¿Qué es HTML y CSS? | [JSFiddle](https://jsfiddle.net/9ogmhakf/6/) | [Ver código](https://github.com/1ASI0730-2610-17953-G3-VetCare/html-fundamentals-course-VetSmart/blob/main/starter-files/Leccion1_QueEsUnSitioWeb_starter.html) |
+| 2 | Mi primera página HTML | [JSFiddle](https://jsfiddle.net/ufmskw68/) | [Ver código](https://github.com/1ASI0730-2610-17953-G3-VetCare/html-fundamentals-course-VetSmart/blob/main/starter-files/Leccion2_EstructuraHTML_starter.html) |
+| 3 | Listas, imágenes y enlaces | [JSFiddle](https://jsfiddle.net/PENDIENTE-L3) | [Ver código](https://github.com/1ASI0730-2610-17953-G3-VetCare/html-fundamentals-course-VetSmart/blob/main/starter-files/Leccion3_ElementosHTML_starter.html) |
+| 4 | Selectores y propiedades CSS | [JSFiddle](https://jsfiddle.net/Chebas_16/4u6d3xs0/) | [Ver código](https://github.com/1ASI0730-2610-17953-G3-VetCare/html-fundamentals-course-VetSmart/blob/main/starter-files/Leccion4_IntroduccionCSS_starter.html) |
+| 5 | Centrar, colorear y decorar | [JSFiddle](https://jsfiddle.net/Chebas_16/pysvbcon/) | [Ver código](https://github.com/1ASI0730-2610-17953-G3-VetCare/html-fundamentals-course-VetSmart/blob/main/starter-files/Leccion5_EstiloSimple_starter.html) |
+| 6 | Página de perfil personal | [JSFiddle](https://jsfiddle.net/PENDIENTE-L6) | [Ver código](https://github.com/1ASI0730-2610-17953-G3-VetCare/html-fundamentals-course-VetSmart/blob/main/starter-files/Leccion6_PaginaPerfil_starter.html) |
+| 7 | Corrección de errores comunes | [JSFiddle](https://jsfiddle.net/PENDIENTE-L7) | [Ver código](https://github.com/1ASI0730-2610-17953-G3-VetCare/html-fundamentals-course-VetSmart/blob/main/starter-files/Leccion7_ConsejosSiguientesPasos_starter.html) |
 
 **¡Gracias por completar el curso!**
 
