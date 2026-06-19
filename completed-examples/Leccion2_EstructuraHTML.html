@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Primera Página Web</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fefefe;
+      color: #333;
+      padding: 30px 60px;
+    }
+
+    h1 {
+      color: #2c7a2c;
+      border-bottom: 2px solid #2c7a2c;
+      padding-bottom: 8px;
+    }
+
+    h2 {
+      color: #555;
+      margin-top: 30px;
+    }
+
+    p {
+      line-height: 1.7;
+    }
+
+    .etiqueta {
+      background-color: #e8f5e9;
+      border-left: 4px solid #2c7a2c;
+      padding: 10px 16px;
+      margin: 10px 0;
+      font-family: monospace;
+      font-size: 1em;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Estructura HTML Básica</h1>
+
+  <p>Todo documento HTML sigue esta estructura:</p>
+
+  <div class="etiqueta">&lt;!DOCTYPE html&gt; — Le dice al navegador que esto es HTML5</div>
+  <div class="etiqueta">&lt;html&gt; — Contenedor raíz de toda la página</div>
+  <div class="etiqueta">&lt;head&gt; — Información invisible: título, idioma, estilos</div>
+  <div class="etiqueta">&lt;body&gt; — Todo lo que el usuario VE en la página</div>
+
+  <h2>¿Qué son las etiquetas?</h2>
+  <p>
+    Las etiquetas son palabras entre corchetes angulares que le dicen al navegador
+    qué tipo de contenido hay. Casi siempre van en pares: una etiqueta de apertura
+    y una de cierre.
+  </p>
+  <div class="etiqueta">&lt;p&gt;Esto es un párrafo&lt;/p&gt;</div>
+
+  <h2>¿Qué son los atributos?</h2>
+  <p>
+    Los atributos dan información extra a una etiqueta.
+    Se escriben dentro de la etiqueta de apertura.
+  </p>
+  <div class="etiqueta">&lt;html <strong>lang="es"</strong>&gt; — el atributo lang indica el idioma</div>
+
+</body>
+</html>

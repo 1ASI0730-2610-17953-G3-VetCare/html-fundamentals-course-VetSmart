@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Introducción a CSS</title>
+  <style>
+    /* Selector de etiqueta: aplica a todos los elementos <body> */
+    body {
+      background-color: #f9f0ff;
+      font-family: Georgia, serif;
+      color: #2d2d2d;
+      padding: 40px;
+    }
+
+    /* Selector de etiqueta: aplica a todos los <h1> */
+    h1 {
+      color: #6a0dad;
+      font-size: 2.2em;
+    }
+
+    /* Selector de etiqueta: aplica a todos los <h2> */
+    h2 {
+      color: #9b30d0;
+      font-size: 1.4em;
+      margin-top: 30px;
+    }
+
+    /* Selector de etiqueta: aplica a todos los <p> */
+    p {
+      font-size: 1.05em;
+      line-height: 1.8;
+      max-width: 600px;
+    }
+
+    /* Selector de clase: aplica a cualquier elemento con class="destacado" */
+    .destacado {
+      background-color: #e8d5ff;
+      border-left: 5px solid #6a0dad;
+      padding: 12px 20px;
+      border-radius: 4px;
+      font-family: monospace;
+      font-size: 1em;
+    }
+
+    /* Selector de id: aplica al único elemento con id="nota" */
+    #nota {
+      color: #888;
+      font-size: 0.9em;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Introducción a CSS</h1>
+
+  <p>CSS se escribe con esta estructura:</p>
+  <div class="destacado">selector { propiedad: valor; }</div>
+
+  <h2>Tipos de selectores</h2>
+
+  <p><strong>Selector de etiqueta</strong> — aplica a todos los elementos de ese tipo:</p>
+  <div class="destacado">h1 { color: purple; }</div>
+
+  <p><strong>Selector de clase</strong> — aplica a elementos con un class específico:</p>
+  <div class="destacado">.destacado { background-color: #e8d5ff; }</div>
+
+  <p><strong>Selector de id</strong> — aplica al único elemento con ese id:</p>
+  <div class="destacado">#nota { font-style: italic; }</div>
+
+  <h2>Propiedades más usadas</h2>
+  <div class="destacado">color · background-color · font-family · font-size · padding · margin · border</div>
+
+  <p id="nota">Tip: usa el inspector del navegador (F12) para experimentar con CSS en cualquier página.</p>
+
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Perfil Personal</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #f4f4f4;
+      font-family: Arial, sans-serif;
+      color: #333;
+      padding: 40px 20px;
+    }
+
+    /* Tarjeta de perfil centrada */
+    .perfil {
+      background-color: #ffffff;
+      border-radius: 16px;
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 40px 30px;
+      text-align: center;
+      border-top: 6px solid #2e86c1;
+    }
+
+    .perfil img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 4px solid #2e86c1;
+      object-fit: cover;
+      margin-bottom: 16px;
+    }
+
+    .perfil h1 {
+      font-size: 1.7em;
+      color: #2e86c1;
+      margin-bottom: 4px;
+    }
+
+    .perfil .cargo {
+      font-size: 1em;
+      color: #888;
+      margin-bottom: 20px;
+    }
+
+    .perfil p {
+      font-size: 0.97em;
+      line-height: 1.7;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    /* Sección de habilidades */
+    .habilidades {
+      text-align: left;
+      margin-top: 10px;
+    }
+
+    .habilidades h2 {
+      color: #2e86c1;
+      font-size: 1em;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+    }
+
+    .habilidades ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .habilidades li {
+      background-color: #eaf4fd;
+      border-left: 4px solid #2e86c1;
+      padding: 8px 12px;
+      margin-bottom: 6px;
+      border-radius: 4px;
+      font-size: 0.95em;
+    }
+
+    /* Enlace de contacto */
+    .contacto {
+      display: inline-block;
+      margin-top: 24px;
+      background-color: #2e86c1;
+      color: #ffffff;
+      padding: 10px 26px;
+      border-radius: 20px;
+      text-decoration: none;
+      font-size: 0.95em;
+    }
+
+    .contacto:hover {
+      background-color: #1f6391;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="perfil">
+
+    <img src="https://i.pravatar.cc/150?img=47" alt="Foto de perfil de Alex">
+
+    <h1>Alex García</h1>
+    <p class="cargo">Estudiante de Secundaria · Futuro desarrollador web</p>
+
+    <p>Hola, soy Alex. Me encanta la tecnología y estoy aprendiendo
+       a crear sitios web desde cero. En mi tiempo libre disfruto
+       el fútbol y escuchar música.</p>
+
+    <div class="habilidades">
+      <h2>Lo que estoy aprendiendo</h2>
+      <ul>
+        <li>🌐 Estructura de páginas web con HTML</li>
+        <li>🎨 Estilos y diseño con CSS</li>
+        <li>📐 Centrar y organizar contenido</li>
+        <li>🔗 Crear enlaces e insertar imágenes</li>
+      </ul>
+    </div>
+
+    <a class="contacto" href="mailto:alex@ejemplo.com">✉ Contáctame</a>
+
+  </div>
+
+</body>
+</html>
